@@ -1,0 +1,41 @@
+MIT APP INVENTOR — BUTTON COMMANDS
+
+BluetoothClient1:
+- Connect using ListPicker1
+- Movement buttons send text commands.
+
+Forward Button:
+BluetoothClient1.SendText("F")
+
+Backward Button:
+BluetoothClient1.SendText("B")
+
+Left Button:
+BluetoothClient1.SendText("L")
+
+Right Button:
+BluetoothClient1.SendText("R")
+
+Stop Button:
+BluetoothClient1.SendText("S")
+
+Headlights ON:
+BluetoothClient1.SendText("H")
+
+Headlights OFF:
+BluetoothClient1.SendText("h")
+
+Obstacle-stop ON:
+BluetoothClient1.SendText("A")
+
+Obstacle-stop OFF:
+BluetoothClient1.SendText("a")
+
+PAIRING:
+1. Power the HC-05.
+2. Pair it with the Android phone in Bluetooth settings.
+3. Open the app.
+4. ListPicker.BeforePicking:
+   set Elements to BluetoothClient1.AddressesAndNames
+5. ListPicker.AfterPicking:
+   call BluetoothClient1.Connect(ListPicker1.Selection)
